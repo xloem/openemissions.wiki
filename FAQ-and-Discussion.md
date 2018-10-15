@@ -21,5 +21,6 @@ Homebrew SDR setups seem to create a lot of EM noise.  Is it feasible to shield 
 
 ### Resources
 
+- TSCM Mailing List: http://www.tscm.com/tscm-l.html
 - Tinfoil Chat: https://www.cs.helsinki.fi/u/oottela/tfc.pdf
 - Qubes Air: https://www.qubes-os.org/news/2018/01/22/qubes-air/
