@@ -7,4 +7,4 @@ See [FAQ and Discussion](FAQ and Discussion).
 ### Mirrors
 
 * gitlab: https://gitlab.com/xloem/openemissions/-/wikis/home `git clone https://gitlab.com/xloem/openemissions.wiki.git`
-* github: https://github.com/xloem/openemissions/wiki
+* github: https://github.com/xloem/openemissions/wiki `git clone https://github.com/xloem/openemissions.wiki.git`
