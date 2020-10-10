@@ -7,6 +7,12 @@ This wiki and repository is a possible jumping-off point.  It was holding xloem'
 - Possible organized decision-making: https://www.loomio.org/g/MYQFl2dC/open-emissions
 - Introduction thread on cpunks: https://www.mail-archive.com/cypherpunks@lists.cpunks.org/msg12236.html
 
+### Cheap Shielding and Doors
+
+One approach for wideband high frequency shielding is layers of insulated copper foil, with all seams fully soldered.  A powered door could solder itself sealed shut by engaging heating elements affixed to its perimeter.
+
+xloem errs on the side of round doors, to reduce possible antenna effects of corners.
+
 ### Wiring Shielded Rooms
 
 Power and networking lines entering a room act as antennas and carry unintended information. ((citation needed)
