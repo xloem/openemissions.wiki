@@ -6,7 +6,7 @@ See [FAQ and Discussion](FAQ and Discussion).
 
 Information [To Organise](To Organise).
 
-[Signals Education]
+Education notes on [Signals Education](signals).
 
 ### Mirrors
 
