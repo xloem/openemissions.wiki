@@ -6,6 +6,8 @@ See [FAQ and Discussion](FAQ and Discussion).
 
 Information [To Organise](To Organise).
 
+[Signals Education]
+
 ### Mirrors
 
 * gitlab: https://gitlab.com/xloem/openemissions/-/wikis/home `git clone https://gitlab.com/xloem/openemissions.wiki.git`
