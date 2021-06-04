@@ -10,3 +10,4 @@ A probability space is defined as (O, F, P), where O is the set of all possible 
 A random variables is defined as a real-valued function of an outcome O.
 A random or stochastic process or function is defined as a function of both outcome and time, all in the same probability space.
 If outcome is held constant, the stochastic process is a random signal, called sample-path, trajectory, or sample function.  Similarly time may be fixed to consider a stochastic process as a random variable, which is called a value process or a sample of a process.
+Statistics, such as having a zero mean or finite variance, apply to a stochastic process if they apply to every random variable that compose that process.
