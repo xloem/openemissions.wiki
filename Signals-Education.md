@@ -17,3 +17,5 @@ If outcome is held constant, the stochastic process is a random signal x or x(),
 Statistics, such as having a zero mean or finite variance, apply to a stochastic process if they apply to every random variable that compose that process.
 
 Stochastic processes may be either discrete-time, X_v, or continuous-time, X(t).
+
+The book contains ten exercises on this content.
