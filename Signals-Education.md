@@ -18,4 +18,4 @@ Statistics, such as having a zero mean or finite variance, apply to a stochastic
 
 Stochastic processes may be either discrete-time, X_v, or continuous-time, X(t).
 
-The book contains ten exercises on this content, starting on page 218.
+The book contains [ten exercises on this content](AFIDC Exercises Ch12) starting on page 218.
