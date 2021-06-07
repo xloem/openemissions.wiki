@@ -13,7 +13,7 @@ An integral is a calculation of the total area between u(t), u = 0, and defined 
 For the purpose of digital communications, the integral of a complex-valued signal is defined as the separate integral of its real and complex parts each with regard to real-valued t, summed together as a complex number. 
  Some functions are not considered integrable.
 
-||u||_1 is notation for Int[ |u(t)|, t]
+||u||_1 is notation for the full integral of the magnitude of u: Int[ |u(t)|, t=-inf...inf]
 
 - Int[a u + b v] = a Int[u] + b Int[v]
 - Int[u*] = Int[u]*
