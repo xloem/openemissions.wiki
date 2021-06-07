@@ -7,6 +7,7 @@ https://www.afidc.ethz.ch/A_Foundation_in_Digital_Communication/Getting_the_Book
 A signal is any real or complex valued function of time.  Mirroring or reflecting a signal means amplifying it by a factor of -1, not reversing its behavior in time.
 
 All symbols used in the book are concisely explained starting page 869.
+### Chapter 2 Signals Integrals Sets
 ### Chapter 12 Stochastic Processes
 A probability space is defined as (O, F, P), where O is the set of all possible states (outcomes), F the set of all groups among O that could be of interest (categories of events), and P(F) the probability of the events.
 
