@@ -21,3 +21,5 @@ Statistics, such as having a zero mean or finite variance, apply to a stochastic
 Stochastic processes may be either discrete-time, X_v, or continuous-time, X(t).
 
 The book contains [ten exercises on this content](AFIDC Exercises Ch12) starting on page 218.
+## Principles of Digital Communication I
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-450-principles-of-digital-communication-i-fall-2009/
